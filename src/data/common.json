@@ -1,0 +1,142 @@
+{
+  "transactions": [
+    { "id": "t001", "date": "2024-01-05", "description": "Monthly Salary", "category": "Salary", "type": "income", "amount": 8500 },
+    { "id": "t002", "date": "2024-01-06", "description": "Rent Payment", "category": "Housing & Rent", "type": "expense", "amount": 2200 },
+    { "id": "t003", "date": "2024-01-08", "description": "Whole Foods Market", "category": "Food & Dining", "type": "expense", "amount": 145.50 },
+    { "id": "t004", "date": "2024-01-10", "description": "Netflix Subscription", "category": "Entertainment", "type": "expense", "amount": 15.99 },
+    { "id": "t005", "date": "2024-01-12", "description": "Freelance Project - Web Design", "category": "Freelance", "type": "income", "amount": 1200 },
+    { "id": "t006", "date": "2024-01-14", "description": "Uber Rides", "category": "Transportation", "type": "expense", "amount": 65.00 },
+    { "id": "t007", "date": "2024-01-15", "description": "Amazon Shopping", "category": "Shopping", "type": "expense", "amount": 234.99 },
+    { "id": "t008", "date": "2024-01-18", "description": "Gym Membership", "category": "Healthcare", "type": "expense", "amount": 49.99 },
+    { "id": "t009", "date": "2024-01-20", "description": "Electric Bill", "category": "Utilities", "type": "expense", "amount": 88.50 },
+    { "id": "t010", "date": "2024-01-22", "description": "Online Course - React", "category": "Education", "type": "expense", "amount": 29.99 },
+    { "id": "t011", "date": "2024-01-25", "description": "Stock Dividends", "category": "Investments", "type": "income", "amount": 320.00 },
+    { "id": "t012", "date": "2024-01-28", "description": "Restaurant Dinner", "category": "Food & Dining", "type": "expense", "amount": 78.20 },
+    { "id": "t013", "date": "2024-02-05", "description": "Monthly Salary", "category": "Salary", "type": "income", "amount": 8500 },
+    { "id": "t014", "date": "2024-02-06", "description": "Rent Payment", "category": "Housing & Rent", "type": "expense", "amount": 2200 },
+    { "id": "t015", "date": "2024-02-09", "description": "Grocery Store", "category": "Food & Dining", "type": "expense", "amount": 123.40 },
+    { "id": "t016", "date": "2024-02-12", "description": "Flight Tickets - NY Trip", "category": "Travel", "type": "expense", "amount": 450.00 },
+    { "id": "t017", "date": "2024-02-14", "description": "Freelance - Logo Design", "category": "Freelance", "type": "income", "amount": 500 },
+    { "id": "t018", "date": "2024-02-16", "description": "Gas Station", "category": "Transportation", "type": "expense", "amount": 55.00 },
+    { "id": "t019", "date": "2024-02-19", "description": "Spotify Premium", "category": "Entertainment", "type": "expense", "amount": 9.99 },
+    { "id": "t020", "date": "2024-02-22", "description": "Doctor Visit", "category": "Healthcare", "type": "expense", "amount": 120.00 },
+    { "id": "t021", "date": "2024-02-24", "description": "Water & Internet", "category": "Utilities", "type": "expense", "amount": 95.00 },
+    { "id": "t022", "date": "2024-02-25", "description": "Investment Returns", "category": "Investments", "type": "income", "amount": 785.00 },
+    { "id": "t023", "date": "2024-02-27", "description": "New Shoes", "category": "Shopping", "type": "expense", "amount": 110.00 },
+    { "id": "t024", "date": "2024-03-05", "description": "Monthly Salary", "category": "Salary", "type": "income", "amount": 8500 },
+    { "id": "t025", "date": "2024-03-06", "description": "Rent Payment", "category": "Housing & Rent", "type": "expense", "amount": 2200 },
+    { "id": "t026", "date": "2024-03-08", "description": "Coffee Shop", "category": "Food & Dining", "type": "expense", "amount": 45.60 },
+    { "id": "t027", "date": "2024-03-11", "description": "Freelance Consulting", "category": "Freelance", "type": "income", "amount": 2000 },
+    { "id": "t028", "date": "2024-03-14", "description": "Car Insurance", "category": "Transportation", "type": "expense", "amount": 175.00 },
+    { "id": "t029", "date": "2024-03-17", "description": "Movie Tickets", "category": "Entertainment", "type": "expense", "amount": 32.00 },
+    { "id": "t030", "date": "2024-03-20", "description": "Pharmacy", "category": "Healthcare", "type": "expense", "amount": 45.00 },
+    { "id": "t031", "date": "2024-03-22", "description": "Udemy Course Bundle", "category": "Education", "type": "expense", "amount": 79.99 },
+    { "id": "t032", "date": "2024-03-25", "description": "Stock Dividends Q1", "category": "Investments", "type": "income", "amount": 650.00 },
+    { "id": "t033", "date": "2024-03-28", "description": "Electronics - AirPods", "category": "Shopping", "type": "expense", "amount": 249.00 },
+    { "id": "t034", "date": "2024-03-30", "description": "Electric & Gas Bill", "category": "Utilities", "type": "expense", "amount": 112.00 }
+  ],
+  "categories": [
+    "Food & Dining", "Housing & Rent", "Transportation", "Healthcare",
+    "Entertainment", "Shopping", "Utilities", "Education", "Travel",
+    "Investments", "Salary", "Freelance", "Other"
+  ],
+  "chartData": [
+    { "month": "Jan", "income": 10020, "expenses": 2907.17, "balance": 7112.83 },
+    { "month": "Feb", "income": 9785, "expenses": 3163.39, "balance": 6621.61 },
+    { "month": "Mar", "income": 11150, "expenses": 2938.59, "balance": 8211.41 }
+  ],
+  "categoryColors": {
+    "Food & Dining":   "#F59E0B",
+    "Housing & Rent":  "#6366F1",
+    "Transportation":  "#3B82F6",
+    "Healthcare":      "#EC4899",
+    "Entertainment":   "#8B5CF6",
+    "Shopping":        "#EF4444",
+    "Utilities":       "#14B8A6",
+    "Education":       "#06B6D4",
+    "Travel":          "#F97316",
+    "Investments":     "#10B981",
+    "Salary":          "#22C55E",
+    "Freelance":       "#A855F7",
+    "Other":           "#94A3B8"
+  },
+  "app": {
+    "name": "LeafLedger",
+    "display": { "first": "Leaf", "second": "Ledger" }
+  },
+  "sidebar": {
+    "nav": [
+      { "id": "dashboard", "to": "/dashboard", "label": "Dashboard", "icon": "LayoutDashboard" },
+      { "id": "transactions", "to": "/transactions", "label": "Transactions", "icon": "CreditCard" },
+      { "id": "insights", "to": "/insights", "label": "Insights", "icon": "TrendingUp" },
+      { "id": "ledger", "to": "/ledger", "label": "Ledger", "icon": "Handshake" }
+    ],
+    "addBudget": "Add / Budget",
+    "accessControl": {
+      "title": "Access Control",
+      "admin": { "label": "Admin", "desc": "Full access: add, edit & delete." },
+      "viewer": { "label": "Viewer", "desc": "Read-only. Switch to Admin to manage data." }
+    }
+  },
+  "topbar": {
+    "titles": {
+      "/dashboard": "Dashboard",
+      "/transactions": "Transactions",
+      "/insights": "Insights",
+      "/add-expense": "Add Transaction",
+      "/ledger": "Ledger"
+    },
+    "months": [
+      "January", "February", "March", "April", "May", "June",
+      "July", "August", "September", "October", "November", "December"
+    ]
+  },
+  "dashboard": {
+    "summary": {
+      "income": { "label": "Total Income", "desc": "All inflows this period" },
+      "expenses": { "label": "Total Expenses", "desc": "All outflows this period" },
+      "avgSpend": { "label": "Daily Avg Spend", "desc": "Avg spent per day this month" },
+      "balance": { "label": "Total Balance", "saved": "of income saved" },
+      "budget": { "label": "Budget Remaining", "onTrack": "On track", "overspent": "Overspent!" }
+    }
+  },
+  "forms": {
+    "transaction": {
+      "add": "Add Transaction",
+      "edit": "Edit Transaction",
+      "save": "Save Changes",
+      "type": { "income": "Income", "expense": "Expense" },
+      "placeholders": {
+        "desc": "e.g. Monthly Salary, Netflix, Coffee run",
+        "amount": "0.00",
+        "customDesc": "What did you spend on? e.g. Birthday gift, gym fees"
+      },
+      "errors": {
+        "desc": "Description is required",
+        "customDesc": "Expenditure name is required",
+        "amount": "Enter a valid positive amount",
+        "date": "Date is required"
+      }
+    },
+    "budget": {
+      "title": "Monthly Budget",
+      "tab": "Monthly Budget",
+      "addTab": "Add Transaction",
+      "setLimit": "Set your spending limit for",
+      "budgetingFor": "Budgeting for",
+      "viewOnly": "View Only",
+      "viewOnlyDesc": "Budgets can only be set or modified for the current month. Switch to the current month in the dashboard to update your budget.",
+      "currentBudget": "Current Budget",
+      "budgetSet": "Budget Set",
+      "clear": "Clear budget",
+      "amountLabel": "Budget Amount",
+      "placeholder": "e.g. 3000.00",
+      "noBudgetSet": "No budget set",
+      "descCurrent": "This sets your total spending limit. The dashboard will show how much remains.",
+      "descHistorical": "You are viewing a historical or future period. Budgets are read-only here.",
+      "saveSuccess": "Budget saved successfully!",
+      "update": "Update Budget",
+      "set": "Set Budget"
+    }
+  }
+}
